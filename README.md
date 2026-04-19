@@ -11,4 +11,4 @@ KiteScore helps riders decide when to hit the water by calculating a personalize
 - **Community Truth:** Real-time spot updates from other riders.
 
 ## Project Brief
-Detailed project specifications can be found in [docs/PROJECT_BRIEF.md](./docs/PROJECT_BRIEF.md).
+Detailed project specifications can be found in [docs/PROJECT_DESCRIPTION.md](./docs/PROJECT_DESCRIPTION.md).
